@@ -1,0 +1,6 @@
+loss_type,loss_reason,lost_tyres
+Performance Loss,Performance Loss,5
+Downtime Loss,Power Fluctuation,4
+Downtime Loss,Mechanical Issue,4
+Downtime Loss,Material Issue,3
+Downtime Loss,Operator Delay,3
